@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>OneNote-Struktur</title>
+    <script>
+      // Laedt eine "<basename>.data.js" adjacent zur HTML-Datei, die
+      // window.__NOTEBOOK_DATA = {...}; setzt. Funktioniert auch ueber
+      // file://, weil <script src> dort erlaubt ist (im Gegensatz zu
+      // fetch). PS-Skript schreibt den entsprechenden .data.js neben
+      // das .html.
+      (function () {
+        var path = window.location.pathname;
+        var base = path.replace(/\.html?$/i, "");
+        // document.write injiziert einen synchron geladenen Script-Tag,
+        // damit window.__NOTEBOOK_DATA gesetzt ist BEVOR main.tsx laeuft.
+        document.write('<script src="' + base + '.data.js" onerror="window.__NOTEBOOK_LOAD_ERROR=true"><\/script>');
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

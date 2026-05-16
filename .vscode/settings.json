@@ -1,0 +1,55 @@
+{
+  "files.encoding": "utf8",
+  "files.eol": "\r\n",
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+
+  "[powershell]": {
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "files.eol": "\r\n",
+    "editor.formatOnSave": false
+  },
+  "[shellscript]": { "files.eol": "\n" },
+  "[dockerfile]": { "files.eol": "\n" },
+  "[yaml]": { "files.eol": "\n", "editor.tabSize": 2 },
+  "[json]": { "files.eol": "\n", "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[jsonc]": { "files.eol": "\n", "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[typescript]": { "files.eol": "\n", "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[typescriptreact]": { "files.eol": "\n", "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[javascript]": { "files.eol": "\n", "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[css]": { "files.eol": "\n", "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[html]": { "files.eol": "\n", "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[markdown]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+
+  "powershell.codeFormatting.preset": "OTBS",
+  "powershell.codeFormatting.useCorrectCasing": true,
+  "powershell.codeFormatting.autoCorrectAliases": true,
+  "powershell.codeFormatting.trimWhitespaceAroundPipe": true,
+  "powershell.scriptAnalysis.enable": true,
+  "powershell.scriptAnalysis.settingsPath": "PSScriptAnalyzerSettings.psd1",
+  "powershell.integratedConsole.showOnStartup": false,
+
+  "eslint.workingDirectories": [{ "directory": "app", "changeProcessCWD": true }],
+  "eslint.validate": ["javascript", "typescript", "typescriptreact"],
+  "prettier.requireConfig": true,
+
+  "typescript.tsdk": "app/node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+
+  "cSpell.language": "en,de,de-CH",
+  "cSpell.enableFiletypes": [
+    "powershell",
+    "markdown",
+    "json",
+    "html",
+    "typescript",
+    "typescriptreact",
+    "css"
+  ],
+  "cSpell.ignorePaths": ["app/node_modules", "app/dist", "**/*.lock", "**/package-lock.json"]
+}

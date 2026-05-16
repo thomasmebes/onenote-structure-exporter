@@ -1,0 +1,47 @@
+# PowerShell
+*.bak
+*.tmp
+*.log
+Modules/
+
+# Windows / OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+$Recycle.Bin/
+*.lnk
+
+# Editor / IDE
+*.swp
+*.swo
+*~
+.vscode/launch.json.user
+.vscode/*.local.json
+.idea/
+
+# Claude Code lokaler State
+.claude/
+
+# App (Vite) Build- und Modul-Artefakte
+app/node_modules/
+app/dist/
+app/.eslintcache
+
+# Docker-Volume-Reste falls jemals lokal extrahiert
+docker/volumes/
+
+# Script-Outputs (Standardnamen aus Export-OneNoteStructure.ps1)
+onenote_struktur_links.md
+onenote_struktur_links.html
+onenote_struktur_links.json
+examples/*.md
+examples/*.html
+examples/*.json
+
+# PowerShell-Test-Artefakte
+TestResults/
+*.tests.xml
+coverage.xml
+
+.claude/settings.local.json

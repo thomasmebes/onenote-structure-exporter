@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Export OneNote (interaktiv)",
+      "type": "PowerShell",
+      "request": "launch",
+      "script": "${workspaceFolder}/src/Export-OneNoteStructure.ps1",
+      "cwd": "${workspaceFolder}/src",
+      "args": []
+    }
+  ]
+}

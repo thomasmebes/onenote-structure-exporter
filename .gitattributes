@@ -1,0 +1,30 @@
+# Standard: text auto-detect, normalized to LF on commit
+* text=auto eol=lf
+
+# Skripte/Configs explizit als LF (Alpine-Shells im Container brechen mit CRLF)
+*.sh           text eol=lf
+*.mjs          text eol=lf
+*.js           text eol=lf
+*.ts           text eol=lf
+*.tsx          text eol=lf
+*.json         text eol=lf
+*.yml          text eol=lf
+*.yaml         text eol=lf
+Dockerfile     text eol=lf
+docker/**      text eol=lf
+app/**         text eol=lf
+
+# Windows-only Skripte / Konfigs als CRLF
+*.ps1          text eol=crlf
+*.psm1         text eol=crlf
+*.psd1         text eol=crlf
+*.cmd          text eol=crlf
+*.bat          text eol=crlf
+
+# Binaer
+*.png          binary
+*.jpg          binary
+*.jpeg         binary
+*.gif          binary
+*.ico          binary
+*.pdf          binary

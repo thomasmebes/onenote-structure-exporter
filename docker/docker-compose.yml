@@ -1,0 +1,24 @@
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: onenote-structure-viewer:dev
+    container_name: onenote-viewer-dev
+    ports:
+      - "5173:5173"
+    working_dir: /app
+    volumes:
+      # Quellcode live mounten fuer Hot-Reload
+      - ../app:/app
+      # node_modules als named volume - Host-Bind-Mount darf sie nicht ueberschatten
+      - app_node_modules:/app/node_modules
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+      - WATCHPACK_POLLING=true
+    stdin_open: true
+    tty: true
+    command: ["npm", "run", "dev", "--", "--host", "0.0.0.0"]
+
+volumes:
+  app_node_modules:
